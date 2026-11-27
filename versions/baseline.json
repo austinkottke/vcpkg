@@ -8408,6 +8408,10 @@
       "baseline": "8.0.2",
       "port-version": 6
     },
+    "qivot": {
+      "baseline": "1.0.6",
+      "port-version": 0
+    },
     "qlementine": {
       "baseline": "1.4.2",
       "port-version": 1
